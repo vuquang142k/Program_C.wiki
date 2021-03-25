@@ -72,7 +72,11 @@ git diff --cached
 git reset .
 ``` 
 # 18. Файл readme.txt верните в исходное состояние
- 
+ C помощью команды git checkout мы можем вернуть в исходное состояние.
+```
+$ git checkout readme.txt
+Updated 1 path from the index
+```
 # 19. Зафиксируйте изменения в измененных файлах по одному
 ```
 git add file_1
